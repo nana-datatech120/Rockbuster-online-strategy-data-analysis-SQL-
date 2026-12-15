@@ -4,10 +4,11 @@
 Facing intense competition from streaming platforms such as Netflix and Amazon Prime, **Rockbuster Stealth LLC**—a former brick-and-mortar movie rental company—plans to leverage its existing film licenses to launch an online video rental service.
 
 Working from a Business Intelligence (BI) perspective, this project loads Rockbuster's relational dataset into **PostgreSQL** and uses **SQL** to answer key strategic questions for the 2020 launch:
-1. Which film ratings contribute the highest and lowest share of revenue?
-2. What are the minimum, average, and maximum rental durations across films?
-3. Which countries have the largest customer base and highest revenue, and where are top high-LTV customers located?
-4. How should Rockbuster prioritize content and regional marketing for its online rollout?
+1. Which movies contributed the most/least to revenue gain?
+2. What was the average rental duration for all videos?
+3. Which countries are Rockbuster customers based in?
+4. Where are customers with a high lifetime value based?
+5. Do sales figures vary between geographic regions?
 
 ---
 

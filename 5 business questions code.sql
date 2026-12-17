@@ -1,7 +1,7 @@
 /* 1.Which movies contributed the most/least to revenue gain? */
 
 SELECT fm.rating AS genre,
-                    SUM (pmt. amount) AS total_revenus
+                    SUM (pmt. amount) AS total_revenues
 FROM payment AS pmt
 JOIN rental AS rent ON pmt.rental_id =rent.rental_id
 JOIN inventory AS inv ON rent.inventory_id = inv.inventory_id
@@ -26,7 +26,7 @@ JOIN address AS addr ON cust.address_id= addr.address_id
 JOIN city AS cty ON addr.city_id = cty.city_id
 JOIN country AS cnty ON cty.country_id = cnty.country_id
 GROUP BY cnty.country
-ORDER BY cust_customer DESC							
+ORDER BY cust_customer DESC；							
 
 							
 /* 4.Where are customers with a high lifetime value based? */							
